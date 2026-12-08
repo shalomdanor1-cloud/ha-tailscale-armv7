@@ -1,0 +1,20 @@
+name: Tailscale (home gateway)
+version: "1.106.4-1"
+slug: tailscale_home
+description: Official Tailscale (static build) as a subnet router for the home network, for 32-bit ARM (iHost) too.
+url: https://github.com/shalomdanor1-cloud/ha-tailscale-armv7
+arch:
+  - armv7
+  - armhf
+  - aarch64
+  - amd64
+init: false
+startup: services
+boot: auto
+host_network: true
+options:
+  routes: "10.100.102.0/24"
+  hostname: "home-assistant"
+schema:
+  routes: str
+  hostname: str
